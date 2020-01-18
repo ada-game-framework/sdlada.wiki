@@ -1,6 +1,6 @@
 # SDLAda
 
-* Introduction
-* Installation
-* API Reference
-* Tutorial
+* [[Introduction|Introduction]]
+* [[Installation|Installation]]
+* [[API Reference|API_Reference]]
+* [[Tutorial|Tutorial]]
