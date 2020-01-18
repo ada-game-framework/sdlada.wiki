@@ -2,5 +2,5 @@
 
 * [[Introduction|Introduction]]
 * [[Installation|Installation]]
-* [[API Reference|API_Reference]]
+* [[API Reference|API-Reference]]
 * [[Tutorial|Tutorial]]
